@@ -1,7 +1,7 @@
 In the ICUAS'26 UAV Competition simulation scenario, we have three types of markers. The markers are differentiated by their ArUco ID, as follows:
 
 * **Tag ID 0-10**: Target marker. These IDs need to be found and reported.
-* **Tag ID 11-20**: Landing platform marker. These IDs denote that the landing platform is right below the target
+* **Tag ID 11-20**: Landing platform marker. These IDs denote that the landing platform is right below the marker
 * **Tag ID 21+**: Decoy marker, these do not denote targets nor landing platforms. 
 
 # Marker ID distribution
